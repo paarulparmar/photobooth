@@ -1,0 +1,8 @@
+{
+  "name": "udaipur-photobooth",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Standalone website for Udaipur Photobooth",
+  "scripts": { "start": "node server.js", "build": "node build.js" },
+  "engines": { "node": ">=18" }
+}
